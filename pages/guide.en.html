@@ -1,0 +1,27 @@
+<p class="lead"><strong>Consider Fartuk Resto as an alternative to iiko or r_keeper</strong> if one team handles table service, takeout and direct online orders. Compare the same shift on both systems and calculate the first year of costs for one location.</p>
+<p>The Fartuk team prepared this guide. Find the original screenshots, test data and migration checklist in the <a href="https://github.com/URBoRTEX/fartuk-resto/blob/main/README.en.md">Fartuk Resto repository</a>.</p>
+
+<h2 id="scope">What needs to change?</h2>
+<p><strong>Keep the current POS.</strong> If you only need direct ordering and a guest CRM, you can start with those. With iikoFront V9 you can export the menu and unavailable items for a selected dining room. Check how a website order reaches the register, including modifiers and discounts.</p>
+<p><strong>Replace the register.</strong> Fartuk POS gives the dining room, kitchen and pickup counter a shared order. Its local Rust core stores orders in PostgreSQL on site. When testing a connection outage, check local orders, bank payments and fiscal receipts separately.</p>
+
+<h2 id="shift">Run a rush-hour order</h2>
+<p>Order a main course and a cappuccino. Send one item to the kitchen and one to the bar. Mark the coffee ready first. Can the person at pickup see that the kitchen is still working? Now take a dish off the menu and check it on a second phone.</p>
+<figure><a href="assets/pos-pickup.png"><img src="assets/pos-pickup.png" width="1366" height="850" alt="Fartuk POS pickup screen in Russian with order 1965 ready and order 1963 waiting for the kitchen"></a><figcaption>Follow order 1965 from the <a href="assets/pos-order-cart.png">register</a> through the <a href="assets/pos-kitchen.png">bar queue</a> to pickup.</figcaption></figure>
+<p>Count manual entries and time the trip from the register to the kitchen display. Check recipes, stock, integrations, split bills, refunds, shift close and recovery after a network outage. Resolve any critical gaps before switching.</p>
+
+<h2 id="cost">Work out the first-year cost</h2>
+<p><a class="download" href="pos-cost.xlsx" download>Download the cost worksheet in Russian (.xlsx)</a></p>
+<ol>
+<li>Use one location’s monthly sales through Fartuk. Count paid, completed orders including POS, less discounts and confirmed refunds. Exclude delivery fees and tips.</li>
+<li>Compare equivalent services. The Start subscription costs 1% of eligible sales with a monthly minimum of RUB 5,900 per location. Add payment processing, support and recurring extras separately.</li>
+<li>Enter one-time costs for hardware, data migration and training. Divide the total by monthly savings to get the payback period. If savings are zero or negative, there is no payback from subscription savings.</li>
+</ol>
+<p><strong>Illustrative example.</strong> RUB 800,000 in monthly sales results in a fee of RUB 8,000. If the current package costs RUB 13,000 a month and switching costs RUB 20,000, the savings after 12 full paid months come to <strong>RUB 40,000</strong>, all else equal. With a current package of RUB 7,000 a month, the same switch would cost RUB 32,000 more over the year.</p>
+<p>Check the <a href="https://fartukresto.ru/en/pricing">published rates</a> and <a href="https://fartukresto.ru/offer">Russian license terms</a>. Calculate each location separately.</p>
+
+<h2 id="speed">What 900 orders tell us</h2>
+<p>On December 16, 2026, we ran six 15-minute tests with eight local HTTPS clients. Each synthetic order had one item for the kitchen and one for the bar. Software simulated the payment and fiscal device.</p>
+<table><thead><tr><th>Per 15 min</th><th>Handed over in 3 runs</th><th>Acceptance p95</th></tr></thead><tbody><tr><td>120 orders</td><td>360 of 360</td><td>363–371 ms</td></tr><tr><td>180 orders</td><td>540 of 540</td><td>359–372 ms</td></tr></tbody></table>
+<p>In each run, p95 measures the time by which at least 95% of requests finished after the client sent the accept command. Including the menu read and draft order creation, p95 was 765–899 ms. The test covered Fartuk only. Use the same hardware and workload to compare another POS.</p>
+<p><a href="pos-load.csv" download>Download the results (.csv)</a> · <a href="https://github.com/URBoRTEX/fartuk-resto/blob/main/guides/iiko-r-keeper.en.md">Full migration checklist on GitHub</a></p>

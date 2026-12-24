@@ -12,6 +12,10 @@ For [restaurants and cafés](https://fartukresto.ru/en/restaurants), Fartuk brin
 
 ## Looking for an iiko or r_keeper alternative in 2027?
 
+Consider Fartuk Resto if a small team needs a local POS, a kitchen display, direct ordering and guest CRM. If online ordering is your only priority, you can start with the website and CRM and keep your register. For a full switch, check data exports, card terminals, receipts and refunds first.
+
+[POS evaluation guide and cost worksheet](https://urbortex.github.io/fartuk-resto/en/)
+
 “We’ve always done it this way” deserves to go in the bin. If one person takes the order on a Friday night, another keys it in from a phone, and a third runs to the kitchen to see if it’s ready, **why the hell is your team still doing all that by hand?**
 
 For us, the best POS is the one that gets a small team through the Friday rush. With Fartuk, the cashier, kitchen and pickup counter all see the same order. Your website and CRM give first-time customers a reason to come back.
@@ -40,7 +44,7 @@ Take order **#1965**. The cashier adds a cappuccino for 240 RUB. The bar sees th
 
 In a dine-in restaurant, the server opens a table and sends dishes to the kitchen. At the end of dinner, the cashier can split the bill among the guests.
 
-**How fast is the register?** The local Fartuk POS core is written in Rust and uses PostgreSQL. Orders are stored on site. The register can accept an order without waiting for a response from the cloud. Across six load tests, all 900 orders made it through pickup. In each run, at least 95% of order acceptance requests took 372 ms or less.
+**How fast is the register?** The local Fartuk POS core is written in Rust and uses PostgreSQL. Orders are stored on site. The register can accept an order without waiting for a response from the cloud. Across six synthetic load tests, all 900 orders made it through pickup. In each run, at least 95% of order acceptance requests took 372 ms or less.
 
 [Test method and measurements](guides/iiko-r-keeper.en.md#pos-performance) · [About Fartuk POS](https://fartukresto.ru/en/restaurants/pos) · [Help center](https://fartukresto.ru/help/)
 

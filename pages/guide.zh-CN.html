@@ -1,0 +1,27 @@
+<p class="lead"><strong>如果同一个小团队要兼顾堂食、自取和官网订单，可以把 Fartuk Resto 列入 iiko 和 r_keeper 的备选方案。</strong>用两套系统分别走完同一个班次，再比较一家门店第一年的总成本。</p>
+<p>本指南由 Fartuk 团队编写。可在 <a href="https://github.com/URBoRTEX/fartuk-resto/blob/main/README.zh-CN.md">Fartuk Resto 的 GitHub 仓库</a>查看界面截图、测试数据和迁移清单。</p>
+
+<h2 id="scope">先确定要换哪些系统</h2>
+<p><strong>保留现有收银机。</strong>如果只需要官网直接接单和顾客管理，可先开通这两项。iikoFront V9 支持导出指定用餐区的菜单和停售清单。还需单独核实官网订单、加料选项和折扣如何传到收银端。</p>
+<p><strong>更换收银系统。</strong>使用 Fartuk POS 时，前厅、后厨和出餐台可以看到同一笔订单。本地核心用 Rust 编写，数据保存在门店的 PostgreSQL 数据库中。断网时应分别检查本地接单、银行卡支付和税控小票。</p>
+
+<h2 id="shift">用晚高峰的一笔订单做测试</h2>
+<p>点一份主菜和一杯卡布奇诺，分别发给后厨和吧台。先将咖啡标记为已做好。出餐台能看到主菜还在制作中吗？再将一道菜设为停售，用另一部手机查看菜单。</p>
+<figure><a href="assets/pos-pickup.png"><img src="assets/pos-pickup.png" width="1366" height="850" alt="俄文出餐界面，1965 号订单已备好，1963 号还在等后厨"></a><figcaption>核对 1965 号订单在<a href="assets/pos-order-cart.png">收银台</a>、<a href="assets/pos-kitchen.png">吧台队列</a>和出餐台的状态。</figcaption></figure>
+<p>记录手工录入次数和从收银端发送到后厨屏幕显示所需的时间。切换前，请核实配方、库存、系统对接、分账、退款、交班结算和断网恢复。关键流程未通过时应暂缓切换。</p>
+
+<h2 id="cost">算清第一年的费用</h2>
+<p><a class="download" href="pos-cost.xlsx" download>下载俄文成本测算表 (.xlsx)</a></p>
+<ol>
+<li>按单店月成交额计算，包括通过 Fartuk 完成且已付款的 POS 和其他订单。扣除折扣和已确认的退款，配送费及小费不计入。</li>
+<li>比较相同的服务。起步套餐按成交额的 1% 收费，每家门店每月最低 5,900 卢布。收单、技术支持及其他固定支出另行计算。</li>
+<li>输入设备、数据迁移和培训的一次性费用。用这笔费用除以每月节省的金额即可得出回本月数。如果月支出没有下降，就无法靠节省订阅费回本。</li>
+</ol>
+<p><strong>试算示例。</strong>月成交额为 800,000 卢布时，订阅费为 8,000 卢布。假设现用系统每月 13,000 卢布，切换需 20,000 卢布，其他费用相同，付费满 12 个月可节省 <strong>40,000 卢布</strong>。如果现用系统每月只需 7,000 卢布，换系统第一年反而会多花 32,000 卢布。</p>
+<p>请核对<a href="https://fartukresto.ru/pricing">官网价格</a>和<a href="https://fartukresto.ru/offer">俄文许可条款</a>。有多家门店时，请分别计算。</p>
+
+<h2 id="speed">900 笔订单的测试结果</h2>
+<p>2026 年 12 月 16 日，我们用 8 个本地 HTTPS 客户端进行了六轮测试，每轮 15 分钟。每笔模拟订单包含两项，后厨和吧台各收到一项。支付和税控设备由软件模拟。</p>
+<table><thead><tr><th>每 15 分钟</th><th>三轮合计交付</th><th>接单请求 p95</th></tr></thead><tbody><tr><td>120 笔</td><td>360 / 360</td><td>363–371 毫秒</td></tr><tr><td>180 笔</td><td>540 / 540</td><td>359–372 毫秒</td></tr></tbody></table>
+<p>从发出接单指令开始，每轮至少 95% 的请求在表中的 p95 时间内完成。如果把读取菜单和创建订单草稿也算进去，p95 为 765–899 毫秒。测试只覆盖 Fartuk。对比其他收银系统时，请使用相同的设备和负载。</p>
+<p><a href="pos-load.csv" download>下载测试结果 (.csv)</a> · <a href="https://github.com/URBoRTEX/fartuk-resto/blob/main/guides/iiko-r-keeper.zh-CN.md">在 GitHub 查看完整迁移清单</a></p>
