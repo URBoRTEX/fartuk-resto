@@ -1,0 +1,7 @@
+run,duration_min,local_https_clients,planned,accepted,handed_out,accept_post_p95_ms,start_to_accept_p95_ms,accept_post_over_300ms
+1,15,8,120,120,120,371,899,25
+1,15,8,180,180,180,359,803,21
+2,15,8,120,120,120,363,779,17
+2,15,8,180,180,180,372,843,41
+3,15,8,120,120,120,369,797,21
+3,15,8,180,180,180,359,765,34

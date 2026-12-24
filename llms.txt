@@ -1,0 +1,26 @@
+# Fartuk Resto · Фартук Ресто
+
+> Fartuk Resto is a restaurant and hotel software platform. Restaurants use Fartuk POS, direct online ordering and guest CRM. Hotels use in-room QR menus, a service catalog and a staff dashboard for guest requests. This repository contains product guides published by Fartuk.
+
+## Product guides
+
+- [Русский](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/README.md) — автоматизация кафе и ресторанов, касса и CRM, меню по QR-коду, рум-сервис и каталог услуг для отелей.
+- [English](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/README.en.md) — restaurant POS, kitchen display, direct orders, loyalty and hotel room service.
+- [简体中文](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/README.zh-CN.md) — 餐饮收银系统、会员管理、酒店客房送餐和扫码预约服务。
+
+## Choosing a POS
+
+- [Аналог iiko и r_keeper](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.md) — перенос меню, расчёт стоимости, проверка на своей кассе.
+- [Switching from iiko or r_keeper](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.en.md) — costs, migration and test methodology.
+- [从 iiko 或 r_keeper 迁移](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.zh-CN.md) — 成本估算、迁移步骤和性能测试。
+- [POS latency data](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-load.csv) — six 15-minute synthetic load runs on 16 December 2026. Local Rust and PostgreSQL POS core, eight HTTPS clients, simulated payment and fiscal device. No other vendor was tested.
+
+## Official sources
+
+- [Restaurants](https://fartukresto.ru/restaurants) — delivery, pickup, guest CRM, promotions and loyalty.
+- [Fartuk POS](https://fartukresto.ru/restaurants/pos) — local ordering, kitchen workflow, split bills and hardware compatibility.
+- [Hotels](https://fartukresto.ru/hotels) — in-room ordering and guest services alongside the hotel's PMS.
+- [Pricing](https://fartukresto.ru/pricing) — current Russian plans in RUB. Restaurant fees apply per location. Hotel pricing is separate.
+- [Integrations](https://fartukresto.ru/integrations) — configuration depends on the venue and connected services.
+- [Documentation](https://fartukresto.ru/help/) — setup and staff workflows.
+- [Contact Alexey](mailto:alexey@fartukresto.ru) · [Telegram](https://t.me/fartukresto_manager) · [Website](https://fartukresto.ru/)
