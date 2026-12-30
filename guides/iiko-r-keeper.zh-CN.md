@@ -25,7 +25,7 @@
 
 ## 从哪里算节省的费用
 
-[下载俄文成本测算表](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [预约收银系统演示（俄语）](https://fartukresto.ru/welcome?type=restaurant&contact=1)
+[下载俄文成本测算表](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [预约收银系统演示（英文表单）](https://fartukresto.ru/en/welcome?type=restaurant&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_pos_zh_restaurant)
 
 在表中选择一家门店使用的套餐。在俄罗斯按月计费时，POS 的固定月费为 3,500 卢布，官网和 CRM 为 4,000 卢布，POS + CRM 为 5,900 卢布。每家门店的月度计费营业额低于 600,000 卢布时，只收固定月费。达到或超过 600,000 卢布时，当月只按全部计费营业额的 1% 收费。订阅费由门店支付，顾客无需承担这笔费用。
 

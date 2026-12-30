@@ -31,7 +31,7 @@
 
 ## Сколько стоит замена iiko
 
-[Сравнить расходы на одну точку в Excel](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [Запросить показ кассы](https://fartukresto.ru/welcome?type=restaurant&contact=1)
+[Сравнить расходы на одну точку в Excel](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [Запросить показ кассы](https://fartukresto.ru/welcome?type=restaurant&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_pos_ru_restaurant)
 
 Выберите в таблице тариф для одной точки. При помесячной оплате в России фиксированная плата составляет 3 500 ₽ за POS, 4 000 ₽ за сайт с CRM и 5 900 ₽ за POS + CRM. За месяц с учитываемым оборотом менее 600 000 ₽ точка платит только фиксированную сумму. С 600 000 ₽ включительно она платит только 1% от всего учитываемого оборота за месяц. Заведение оплачивает подписку без сбора с гостя.
 

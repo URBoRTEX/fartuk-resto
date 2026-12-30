@@ -4,7 +4,10 @@
 
 # Fartuk Resto — 餐厅 POS 与 CRM，酒店服务目录与 CRM
 
-**[开通 Fartuk](https://fartukresto.ru/welcome)** · [联系 Alexey](mailto:alexey@fartukresto.ru) · [Telegram](https://t.me/fartukresto_manager) · [价格方案](https://fartukresto.ru/pricing)
+**[预约餐厅演示（英文表单）](https://fartukresto.ru/en/welcome?type=restaurant&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_readme_zh_restaurant)**<br>
+**[预约酒店演示（英文表单）](https://fartukresto.ru/en/welcome?type=hotel&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_readme_zh_hotel)**
+
+[联系 Alexey](mailto:alexey@fartukresto.ru) · [Telegram](https://t.me/fartukresto_manager) · [价格方案（英文）](https://fartukresto.ru/en/pricing)
 
 大型连锁品牌有自己的官网、会员计划和后厨屏幕。一家咖啡馆当班可能只有两个人，却要兼顾这些工作。**我们做 Fartuk，是为了让你从第一家门店起就能提供连锁品牌水准的服务。**
 
@@ -50,15 +53,17 @@
 
 ## 酒店 CRM 与扫码服务目录
 
-**204 号房**的住客想吃晚餐，也想去蒸桑拿。扫码后，他选了三文鱼和熔岩巧克力蛋糕，又找到了 17:00 的空闲桑拿时段。整个过程都在手机浏览器里完成。
+**204 号房**的住客想吃晚餐，也想去蒸桑拿。扫码后，他选了三文鱼和熔岩巧克力蛋糕，还提交了 17:00 使用桑拿房的申请。整个过程都在手机浏览器里完成。
 
-[![酒店客房服务，晚餐送至 204 号房，并预约 17:00 的桑拿](assets/hotel-zh.jpg)](assets/hotel-zh.jpg)
+[![酒店客房服务，晚餐送至 204 号房，并申请预约 17:00 的桑拿](assets/hotel-zh.jpg)](assets/hotel-zh.jpg)
 
-**后厨**收到带房号的订单。**前台**在服务日历中查看并确认预约。**酒店经理**可以更新价格、早餐时段或延迟退房规则，客房里的二维码可以继续使用。
+**后厨**收到带房号的订单。**前台**核对服务日历后，再向住客确认时间。**酒店经理**可以更新价格、早餐时段或延迟退房规则，客房里的二维码可以继续使用。
 
 小型酒店可以从早餐送房做起。郊区度假酒店可以加上设备租赁、桑拿、观光活动和活动日程。客房预订和入住手续继续在你现有的酒店管理系统（PMS）中办理。
 
 [查看酒店服务目录](https://fartukresto.ru/hotels) · [查看酒店 CRM 的订单界面](assets/hotel-crm.webp) · [住客如何查看送餐进度（俄语演示）](https://fartukresto.ru/hotels/video?t=20)
+
+**[用五个步骤检查酒店交接班流程](https://urbortex.github.io/fartuk-resto/zh-cn/hotel/#checklist)**。接班同事能从晚餐订单中查到房号，并在桑拿日程里查到已确认的时间吗？可在线逐项勾选，也可打印成一页。
 
 ## Fartuk 怎么收费
 
@@ -87,6 +92,6 @@
 
 把菜单链接或服务清单发给 Alexey。餐厅请附上门店数量和目前使用的收银系统，酒店请附上客房数量和希望向住客销售的服务。
 
-**[在 Telegram 联系我们](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [开通餐厅服务](https://fartukresto.ru/welcome) · [开通酒店服务](https://fartukresto.ru/welcome?type=hotel)
+**[在 Telegram 联系我们](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [自助开通餐厅服务（英文）](https://fartukresto.ru/en/welcome) · [自助开通酒店服务（英文）](https://fartukresto.ru/en/welcome?type=hotel)
 
 [Fartuk 官网](https://fartukresto.ru/) · [英文产品介绍 PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [产品动态](https://t.me/fartuk_resto) · [「После смены」餐饮与酒店交流群（俄语）](https://t.me/fartuk_club) · [支持](https://t.me/fartuk_resto_bot) · [博客](https://fartukresto.ru/journal) · [合作伙伴](https://fartukresto.ru/affiliate)

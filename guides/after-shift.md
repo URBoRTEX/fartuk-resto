@@ -32,7 +32,7 @@
 
 При 25 повторных покупках обе группы дадут по 6 000 ₽, если в среднем списывать по 60 ₽. Если оставить 80 ₽, для тех же 6 000 ₽ понадобится как минимум 28 заказов. При 27 останется 5 940 ₽, при 28 — 6 160 ₽.
 
-[Сравнить две группы на своих цифрах](https://fartukresto.ru/journal/programma-loyalnosti-restorana#calculation-title) · [Запросить показ для ресторана](https://fartukresto.ru/welcome?type=restaurant&contact=1)
+[Сравнить две группы на своих цифрах](https://fartukresto.ru/journal/programma-loyalnosti-restorana#calculation-title) · [Запросить показ для ресторана](https://fartukresto.ru/welcome?type=restaurant&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_shift_ru_restaurant)
 
 ## Сколько ужинов в номер покроют дополнительный выход сотрудника?
 
@@ -44,7 +44,7 @@
 
 [Посчитать, сколько заказов покроют доплату](https://fartukresto.ru/hotels/room-service#calculation-title). В поле «Расходы на заказ без подачи» впишите 700 ₽. Время подачи учитывается отдельной строкой. Укажите сначала два заказа, затем три. При двух не хватает 360 ₽, а при трёх остаётся 360 ₽ до прочих расходов отеля.
 
-[Посмотреть статус ужина в номер](https://fartukresto.ru/hotels/video?t=20) · [Запросить показ для отеля](https://fartukresto.ru/welcome?type=hotel&contact=1)
+[Лист приёмки смены в отеле](https://urbortex.github.io/fartuk-resto/hotel/#checklist) · [Посмотреть статус ужина в номер](https://fartukresto.ru/hotels/video?t=20) · [Запросить показ для отеля](https://fartukresto.ru/welcome?type=hotel&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_shift_ru_hotel)
 
 ## Где задать вопрос команде Фартука?
 

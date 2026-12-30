@@ -25,7 +25,7 @@ Use the same dishes, workstations, and equipment. Run through the list on your c
 
 ## Where to look for savings
 
-[Download the cost worksheet in Russian](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [Request a POS demo](https://fartukresto.ru/en/welcome?type=restaurant&contact=1)
+[Download the cost worksheet in Russian](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [Request a POS demo](https://fartukresto.ru/en/welcome?type=restaurant&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_pos_en_restaurant)
 
 Select a plan for one location in the worksheet. The fixed monthly fee in Russia is RUB 3,500 for POS, RUB 4,000 for the website and CRM, and RUB 5,900 for POS + CRM. A location with monthly qualifying sales below RUB 600,000 pays only the fixed fee. At RUB 600,000 or more, the location pays only 1% of all its qualifying sales for that month. The restaurant pays the subscription without a guest fee.
 

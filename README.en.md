@@ -4,7 +4,10 @@
 
 # Fartuk Resto — restaurant POS and CRM, hotel service catalog and CRM
 
-**[Get started with Fartuk](https://fartukresto.ru/en/welcome)** · [Email Alexey](mailto:alexey@fartukresto.ru) · [Telegram](https://t.me/fartukresto_manager) · [Pricing](https://fartukresto.ru/en/pricing)
+**[Request a restaurant demo](https://fartukresto.ru/en/welcome?type=restaurant&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_readme_en_restaurant)**<br>
+**[Request a hotel demo](https://fartukresto.ru/en/welcome?type=hotel&contact=1&utm_source=github&utm_medium=referral&utm_campaign=fartuk_direct_2027&utm_content=gh_readme_en_hotel)**
+
+[Email Alexey](mailto:alexey@fartukresto.ru) · [Telegram](https://t.me/fartukresto_manager) · [Pricing](https://fartukresto.ru/en/pricing)
 
 A large chain has its own website, a loyalty program, and kitchen display screens. At your coffee shop, two people on shift might handle all of it. **We built Fartuk for teams that want to run their first location with the tools a chain uses.**
 
@@ -50,15 +53,17 @@ In a dine-in restaurant, the server opens a table and sends dishes to the kitche
 
 ## Hotel CRM and QR-code service catalog
 
-The guest in room **204** wants dinner and a sauna session. They scan the QR code, order salmon and chocolate fondant, and find an open slot at 5 p.m. It all opens in their phone browser.
+The guest in room **204** wants dinner and a sauna session. They scan the QR code, order salmon and chocolate fondant, and request a 5 p.m. sauna session. It all opens in their phone browser.
 
-[![Hotel room service with dinner for room 204 and a sauna booking at 5 p.m.](assets/hotel-en.jpg)](assets/hotel-en.jpg)
+[![Hotel room service with dinner for room 204 and a request for a 5 p.m. sauna session](assets/hotel-en.jpg)](assets/hotel-en.jpg)
 
-**The kitchen** gets the order with the room number. **The front desk** sees the reservation in the service calendar and confirms it. **The manager** can change prices, breakfast hours, or late checkout terms. The QR codes in the rooms stay the same.
+**The kitchen** gets the order with the room number. **The front desk** checks the service calendar and confirms the time with the guest. **The manager** can change prices, breakfast hours, or late checkout terms. The QR codes in the rooms stay the same.
 
 A small hotel can start with in-room breakfast. A country hotel can add equipment rentals, sauna sessions, excursions, and an events calendar. Room bookings and check-in stay in your property management system (PMS).
 
 [Explore the hotel catalog](https://fartukresto.ru/en/hotels) · [See an order in the hotel CRM](assets/hotel-crm.webp) · [How a guest checks a room service order](https://fartukresto.ru/en/hotels/video?t=20)
+
+**[Check a hotel handover in five steps](https://urbortex.github.io/fartuk-resto/en/hotel/#checklist)**. Can the next shift find the room number on the dinner order and the confirmed time on the sauna schedule? Tick the boxes online or print one page.
 
 ## Fartuk pricing
 
