@@ -27,15 +27,15 @@ Use the same dishes, workstations, and equipment. Run through the list on your c
 
 [Download the cost worksheet in Russian](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) · [Request a POS demo](https://fartukresto.ru/en/welcome?type=restaurant&contact=1)
 
-The worksheet and example assume no guest service fee. If the parties agree separately to the guest service fee option for a location, the restaurant pays only the fixed subscription fee.
+Select a plan for one location in the worksheet. The fixed monthly fee in Russia is RUB 3,500 for POS, RUB 4,000 for the website and CRM, and RUB 5,900 for POS + CRM. A location with monthly qualifying sales below RUB 600,000 pays only the fixed fee. At RUB 600,000 or more, the location pays only 1% of all its qualifying sales for that month. The restaurant pays the subscription without a guest fee.
 
-Choose the services you need and arrange a POS pilot in advance if you plan to switch registers. [Monthly rates in Russia](https://fartukresto.ru/en/pricing) are RUB 3,500 for POS, RUB 4,000 for the website and CRM, and RUB 5,900 for POS + CRM. Each location pays the fixed fee on monthly sales up to RUB 600,000. Add 1% only on sales above that threshold.
+Use the value of items in paid, completed orders processed under your plan, after discounts and confirmed refunds. Exclude delivery fees, tips, subscription fees, and external, test, unpaid or cancelled orders. If a refund is confirmed after the billing month in which the order was counted, it reduces qualifying sales in the following billing month. POS + CRM applies one threshold to the location’s combined sales. Count an order only once if both systems handle it.
 
-Use the value of items in paid, completed orders processed under your plan, after discounts and confirmed refunds. If a refund is confirmed after the month of the order closes, deduct it from sales for the next billing month. If the result is negative, enter 0 in cell C15. The fixed monthly fee still applies. Exclude delivery fees, tips, subscription fees, external orders and test orders. POS + CRM uses a single threshold. Count an order only once if both systems handle it. Check the [plan terms](https://fartukresto.ru/en/offer/2026-12-28) against your agreement.
+**A coffee shop on POS + CRM.** With qualifying monthly sales of RUB 800,000 and no prepayment, the fee is RUB 8,000. If equivalent services currently cost RUB 13,000 a month, the shop saves RUB 5,000 a month and recovers a one-time RUB 20,000 switching cost by the end of the fourth paid month. At the same sales level each month, it saves **RUB 40,000** over 12 full paid months after the switching cost.
 
-**A coffee shop on POS + CRM.** Monthly sales of RUB 800,000 exceed the threshold by RUB 200,000. The subscription costs **RUB 7,900**, including the fixed RUB 5,900 and RUB 2,000 on the excess. If equivalent services currently cost RUB 13,000 a month, the monthly savings are RUB 5,100. That covers an illustrative RUB 20,000 switching cost in the fourth paid month.
+Compare equivalent services, including payment processing and support. Enter the one-time costs of hardware, migration and training. If equivalent services currently cost RUB 7,000 a month, expenses rise by RUB 1,000 a month and by RUB 32,000 over 12 full paid months including the switch.
 
-Use your own costs for hardware, data migration, training, support and payment processing. If the current package costs RUB 7,000 instead of RUB 13,000, the same switch would cost RUB 900 more per month, all else equal.
+Compare your bills with the [published rates](https://fartukresto.ru/en/pricing) and check which edition applies to your location. Both parties agree in writing on the plan, location, term and first billing month, citing [the terms dated December 30, 2026](https://fartukresto.ru/en/offer/2026-12-30). Arrange the POS pilot in advance.
 
 ## POS performance
 

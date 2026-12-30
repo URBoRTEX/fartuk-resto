@@ -64,20 +64,20 @@ A small hotel can start with in-room breakfast. A country hotel can add equipmen
 
 If you already have a register, you can start with the ordering website and CRM. For a register, kitchen display and online orders together, choose POS + CRM. We arrange POS pilots in advance. The **30-day free trial** for one location starts when the storefront and CRM are ready. No card is required. Paid access doesn’t start automatically.
 
-| What you need | Base monthly fee in Russia |
+| What you need | Fixed monthly fee in Russia |
 | --- | ---: |
 | [POS](https://fartukresto.ru/en/restaurants/pos) for the register, dining room, kitchen and pickup | RUB 3,500 per location |
 | [CRM](https://fartukresto.ru/en/restaurants/crm) for the website, orders, guest records and loyalty | RUB 4,000 per location |
 | [POS + CRM](https://fartukresto.ru/en/pricing) for in-person and online orders | RUB 5,900 per location |
 | [Hotels](https://fartukresto.ru/en/offer/hotels) for in-room orders and services | RUB 4,999 per hotel with no Fartuk commission on orders |
 
-All three restaurant plans include the first **RUB 600,000** in monthly sales per location. Add **1% only on the amount above that threshold**. Use the value of items in paid, completed orders processed under your plan, after discounts and confirmed refunds. If a refund is confirmed after the month of the order closes, deduct it from sales for the next billing month. Exclude delivery fees, tips, subscription fees, external orders and test orders. POS + CRM has one threshold per location. Count each order once, even if it goes through both systems.
+A location with monthly qualifying sales below RUB 600,000 pays only the fixed fee. At RUB 600,000 or more, the location pays only 1% of all its qualifying sales for that month. Use the value of items in paid, completed orders processed under your plan, after discounts and confirmed refunds. Exclude delivery fees, tips, subscription fees, and external, test, unpaid or cancelled orders. If a refund is confirmed after the billing month in which the order was counted, it reduces qualifying sales in the following billing month. POS + CRM applies one threshold to the location’s combined sales. Count an order only once if both systems handle it.
 
-The example assumes no guest service fee. If the parties agree separately to the guest service fee option for a location, the restaurant pays only the fixed subscription fee.
+The restaurant pays the subscription without a guest fee.
 
-**Two coffee shops on POS + CRM.** With RUB 450,000 in monthly sales, the first shop pays RUB 5,900. With RUB 800,000, the second pays RUB 5,900 plus RUB 2,000 on the excess. Together they pay **RUB 13,800 for the month**.
+**Two coffee shops on POS + CRM.** With no prepayment, the first shop pays RUB 5,900 on qualifying monthly sales of RUB 450,000. The second pays RUB 8,000 on RUB 800,000. They pay **RUB 13,900 for the month** in total.
 
-[Calculate your fee](https://fartukresto.ru/en/pricing) · [POS, CRM and POS + CRM terms](https://fartukresto.ru/en/offer/2026-12-28). Both parties agree in writing on the plan, location, term and first billing month, citing this version of the terms. Existing customers should check which terms apply to their agreement.
+[View plans](https://fartukresto.ru/en/pricing) · [the terms dated December 30, 2026](https://fartukresto.ru/en/offer/2026-12-30). Both parties agree in writing on the plan, location, term and first billing month, citing this edition. Existing customers should check which terms apply to their agreement.
 
 ## After the shift
 
