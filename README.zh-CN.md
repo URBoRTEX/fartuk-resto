@@ -79,10 +79,14 @@
 
 [试算费用](https://fartukresto.ru/pricing) · [POS、CRM 和 POS + CRM 许可条款](https://fartukresto.ru/offer/2026-12-28)。双方需书面确认套餐、门店、期限和首个计费月，并注明适用本版本。已有合同的客户请核对所适用的条款版本。
 
+## 打烊之后
+
+甜点打折后，要多卖多少份，才能让扣除变动成本后剩下的钱和打折前一样多？[查看三个算例并下载计算表](guides/after-shift.md)。指南和表格均为俄语，另有回头客积分抵扣及酒店客房送餐成本的算例。
+
 ## 怎么开始
 
 把菜单链接或服务清单发给 Alexey。餐厅请附上门店数量和目前使用的收银系统，酒店请附上客房数量和希望向住客销售的服务。
 
 **[在 Telegram 联系我们](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [开通餐厅服务](https://fartukresto.ru/welcome) · [开通酒店服务](https://fartukresto.ru/welcome?type=hotel)
 
-[Fartuk 官网](https://fartukresto.ru/) · [英文产品介绍 PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [产品动态](https://t.me/fartuk_resto) · [餐厅和酒店经营者交流群（俄语）](https://t.me/fartuk_club) · [支持](https://t.me/fartuk_resto_bot) · [博客](https://fartukresto.ru/journal) · [合作伙伴](https://fartukresto.ru/affiliate)
+[Fartuk 官网](https://fartukresto.ru/) · [英文产品介绍 PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [产品动态](https://t.me/fartuk_resto) · [「После смены」餐饮与酒店交流群（俄语）](https://t.me/fartuk_club) · [支持](https://t.me/fartuk_resto_bot) · [博客](https://fartukresto.ru/journal) · [合作伙伴](https://fartukresto.ru/affiliate)

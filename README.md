@@ -81,10 +81,14 @@
 
 [Рассчитать свой вариант](https://fartukresto.ru/pricing) · [Условия POS, CRM и POS + CRM](https://fartukresto.ru/offer/2026-12-28). Тариф, точку, срок и первый расчётный месяц согласуют письменно со ссылкой на эту редакцию. При действующем договоре проверьте свою редакцию.
 
+## Клуб «После смены» в Telegram
+
+Кафе снизило цену и продало 25 десертов вместо 20. Сколько порций нужно продать со скидкой, чтобы после расходов на продукты и упаковку осталось столько же денег, сколько раньше? [Откройте три примера и таблицу для своей смены](guides/after-shift.md). В таблице можно также оценить бонус за повторный заказ и стоимость подачи ужина в номер.
+
 ## С чего начать
 
 Пришлите Алексею ссылку на меню или список услуг. Для ресторана укажите число точек и текущую кассу. Для отеля — количество номеров и какие услуги хотите продавать гостям.
 
 **[Написать в Telegram](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [Подключить ресторан](https://fartukresto.ru/welcome) · [Подключить отель](https://fartukresto.ru/welcome?type=hotel)
 
-[Сайт Фартука](https://fartukresto.ru/) · [Презентация PDF](https://fartukresto.ru/presentation/Fartuk-Resto.pdf) · [Новости](https://t.me/fartuk_resto) · [Клуб рестораторов и отельеров](https://t.me/fartuk_club) · [Поддержка](https://t.me/fartuk_resto_bot) · [Журнал](https://fartukresto.ru/journal) · [Партнёрам](https://fartukresto.ru/affiliate)
+[Сайт Фартука](https://fartukresto.ru/) · [Презентация PDF](https://fartukresto.ru/presentation/Fartuk-Resto.pdf) · [Новости](https://t.me/fartuk_resto) · [Клуб «После смены»](https://t.me/fartuk_club) · [Поддержка](https://t.me/fartuk_resto_bot) · [Журнал](https://fartukresto.ru/journal) · [Партнёрам](https://fartukresto.ru/affiliate)

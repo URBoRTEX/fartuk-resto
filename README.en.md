@@ -79,10 +79,14 @@ The example assumes no guest service fee. If the parties agree separately to the
 
 [Calculate your fee](https://fartukresto.ru/en/pricing) · [POS, CRM and POS + CRM terms](https://fartukresto.ru/en/offer/2026-12-28). Both parties agree in writing on the plan, location, term and first billing month, citing this version of the terms. Existing customers should check which terms apply to their agreement.
 
+## After the shift
+
+How many extra desserts would you need to sell at a discount to earn the same amount after variable costs? [Try three worked examples and download the workbook](guides/after-shift.md). The guide and spreadsheet are in Russian. They also cover loyalty bonuses and the cost of serving dinner in a hotel room.
+
 ## Get started
 
 Send Alexey a link to your menu or a list of your services. For a restaurant, include your location count and current POS. For a hotel, include your room count and the services you want to sell to guests.
 
 **[Message us on Telegram](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [Get started as a restaurant](https://fartukresto.ru/en/welcome) · [Get started as a hotel](https://fartukresto.ru/en/welcome?type=hotel)
 
-[Fartuk website](https://fartukresto.ru/en) · [Presentation PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [News](https://t.me/fartuk_resto) · [Restaurant and hotel operators’ group in Russian](https://t.me/fartuk_club) · [Support](https://t.me/fartuk_resto_bot) · [Journal](https://fartukresto.ru/en/journal) · [Partners](https://fartukresto.ru/en/affiliate)
+[Fartuk website](https://fartukresto.ru/en) · [Presentation PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [News](https://t.me/fartuk_resto) · [After the Shift on Telegram (in Russian)](https://t.me/fartuk_club) · [Support](https://t.me/fartuk_resto_bot) · [Journal](https://fartukresto.ru/en/journal) · [Partners](https://fartukresto.ru/en/affiliate)
