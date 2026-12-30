@@ -10,18 +10,21 @@
 <figure><a href="assets/pos-pickup.png"><img src="assets/pos-pickup.png" width="1366" height="850" alt="Fartuk POS pickup screen in Russian with order 1965 ready and order 1963 waiting for the kitchen"></a><figcaption>Follow order 1965 from the <a href="assets/pos-order-cart.png">register</a> through the <a href="assets/pos-kitchen.png">bar queue</a> to pickup.</figcaption></figure>
 <p>Count manual entries and time the trip from the register to the kitchen display. Check recipes, stock, integrations, split bills, refunds, shift close and recovery after a network outage. Resolve any critical gaps before switching.</p>
 
+<p><a href="https://fartukresto.ru/en/restaurants/video?t=16">Order 27 on the kitchen display</a>. At 0:16 the chef starts preparing order 27. Watch who marks it ready and who confirms pickup.</p>
+
 <h2 id="cost">Work out the first-year cost</h2>
 <p><a class="download" href="pos-cost.xlsx" download>Download the cost worksheet in Russian (.xlsx)</a></p>
 <ol>
-<li>Use one location’s monthly sales through Fartuk. Count paid, completed orders including POS, less discounts and confirmed refunds. Exclude delivery fees and tips.</li>
-<li>Compare equivalent services. The Start subscription costs 1% of eligible sales with a monthly minimum of RUB 5,900 per location. Add payment processing, support and recurring extras separately.</li>
-<li>Enter one-time costs for hardware, data migration and training. Divide the total by monthly savings to get the payback period. If savings are zero or negative, there is no payback from subscription savings.</li>
+<li>Select a plan for <strong>one location</strong>. In Russia, monthly billing starts at RUB 3,500 for POS, RUB 4,000 for the website and CRM, or RUB 5,900 for POS + CRM. Add 1% only on monthly sales above RUB 600,000. The worksheet and example assume no guest service fee. If the parties agree separately to the guest service fee option for a location, the restaurant pays only the fixed subscription fee.</li>
+<li>Use the value of items in paid, completed orders processed under your plan, after discounts and confirmed refunds. If a refund is confirmed after the month of the order closes, deduct it from sales for the next billing month. If the result is negative, enter 0 in cell C15. The fixed monthly fee still applies. Exclude delivery fees, tips, subscription fees, external orders and test orders. POS + CRM uses a single threshold. Count each order once, even if it goes through both systems.</li>
+<li>Compare equivalent services, including payment processing and support. Enter the one-time costs of hardware, migration and training. The worksheet shows how many full paid months it takes for savings to cover the switch.</li>
 </ol>
-<p><strong>Illustrative example.</strong> RUB 800,000 in monthly sales results in a fee of RUB 8,000. If the current package costs RUB 13,000 a month and switching costs RUB 20,000, the savings after 12 full paid months come to <strong>RUB 40,000</strong>, all else equal. With a current package of RUB 7,000 a month, the same switch would cost RUB 32,000 more over the year.</p>
-<p>Check the <a href="https://fartukresto.ru/en/pricing">published rates</a> and <a href="https://fartukresto.ru/offer">Russian license terms</a>. Calculate each location separately.</p>
+<p><strong>A coffee shop on POS + CRM.</strong> With monthly sales of RUB 800,000, the fee is RUB 7,900. That’s RUB 5,900 plus 1% of RUB 200,000. If the current package costs RUB 13,000 a month, the shop saves RUB 5,100 a month. After a one-time RUB 20,000 switching cost, it saves <strong>RUB 41,200</strong> over 12 full paid months. If the current package costs RUB 7,000 a month, the switch adds RUB 30,800 in costs over the same period.</p>
+<p>Compare your bills with the <a href="https://fartukresto.ru/en/pricing">published rates</a> and <a href="https://fartukresto.ru/en/offer/2026-12-28">plan terms</a>. Check your agreement and arrange the POS pilot in advance.</p>
 
 <h2 id="speed">What 900 orders tell us</h2>
 <p>On December 16, 2026, we ran six 15-minute tests with eight local HTTPS clients. Each synthetic order had one item for the kitchen and one for the bar. Software simulated the payment and fiscal device.</p>
 <table><thead><tr><th>Per 15 min</th><th>Handed over in 3 runs</th><th>Acceptance p95</th></tr></thead><tbody><tr><td>120 orders</td><td>360 of 360</td><td>363–371 ms</td></tr><tr><td>180 orders</td><td>540 of 540</td><td>359–372 ms</td></tr></tbody></table>
 <p>In each run, p95 measures the time by which at least 95% of requests finished after the client sent the accept command. Including the menu read and draft order creation, p95 was 765–899 ms. The test covered Fartuk only. Use the same hardware and workload to compare another POS.</p>
 <p><a href="pos-load.csv" download>Download the results (.csv)</a> · <a href="https://github.com/URBoRTEX/fartuk-resto/blob/main/guides/iiko-r-keeper.en.md">Full migration checklist on GitHub</a></p>
+<p><a href="https://fartukresto.ru/en/welcome?type=restaurant&amp;contact=1">Request a POS demo</a> · <a href="https://t.me/fartuk_club">Discuss your workflow with other operators in Russian</a></p>

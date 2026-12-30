@@ -11,17 +11,18 @@ BASE = "https://urbortex.github.io/fartuk-resto/"
 REPO = "https://github.com/URBoRTEX/fartuk-resto"
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "pages"
-DATE = "2026-12-25"
+PUBLISHED = "2026-12-25"
+MODIFIED = "2026-12-30"
 LANGS = {
     "ru": ("", "Русский", "ru", "Как выбрать лучший аналог Айки для кафе и ресторана",
            "Проверка альтернативы iiko и r_keeper за одну смену. Таблица для расчёта затрат, перенос меню, кухня и замеры Фартук POS на 900 заказах.",
-           "Команда Фартука · 25 декабря 2026", "Репозиторий на GitHub", "О Фартук POS", "Язык"),
+           "Команда Фартука · Обновлено 30 декабря 2026", "Репозиторий на GitHub", "О Фартук POS", "Язык"),
     "en": ("en/", "English", "en", "How to choose an iiko or r_keeper alternative",
            "A one-shift restaurant POS checklist, a cost worksheet and results from 900 synthetic Fartuk POS orders. Evaluate migration and hardware requirements.",
-           "Fartuk team · December 25, 2026", "GitHub repository", "About Fartuk POS", "Language"),
+           "Fartuk team · Updated December 30, 2026", "GitHub repository", "About Fartuk POS", "Language"),
     "zh-CN": ("zh-cn/", "简体中文", "zh", "如何选择替代 iiko 或 r_keeper 的餐饮收银系统",
            "用一个班次核对收银、后厨和出餐流程，下载单店成本测算表，查看 Fartuk POS 的 900 笔模拟订单测试数据。",
-           "Fartuk 团队 · 2026 年 12 月 25 日", "GitHub 仓库", "了解 Fartuk POS", "语言")
+           "Fartuk 团队 · 更新于 2026 年 12 月 30 日", "GitHub 仓库", "了解 Fartuk POS", "语言")
 }
 
 
@@ -44,7 +45,7 @@ def render(lang):
     data = {"@context":"https://schema.org", "@type":"TechArticle", "mainEntityOfPage":url,
             "headline":title, "inLanguage":lang, "description":summary,
             "author":{"@type":"Organization","name":"Fartuk Resto","url":"https://fartukresto.ru/"},
-            "datePublished":DATE, "dateModified":DATE, "image":BASE + cover,
+            "datePublished":PUBLISHED, "dateModified":MODIFIED, "image":BASE + cover,
             "about":{"@type":"SoftwareApplication","name":"Fartuk POS","url":product,
                      "applicationCategory":"BusinessApplication"},
             "isBasedOn":[REPO, REPO + "/blob/main/guides/pos-load.csv"]}
@@ -86,7 +87,7 @@ def build(out):
         dest = out / path
         dest.mkdir(exist_ok=True)
         (dest / "index.html").write_text(render(lang), encoding="utf-8")
-        urls.append(f'<url><loc>{BASE + path}</loc><lastmod>{DATE}</lastmod></url>')
+        urls.append(f'<url><loc>{BASE + path}</loc><lastmod>{MODIFIED}</lastmod></url>')
         shutil.copy(ROOT / 'assets' / f'cover-{suffix}.png', out / 'assets')
     for img in ('pos-pickup.png', 'pos-order-cart.png', 'pos-kitchen.png'):
         shutil.copy(ROOT / 'assets' / img, out / 'assets')

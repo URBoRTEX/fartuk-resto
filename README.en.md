@@ -14,7 +14,7 @@ For [restaurants and cafés](https://fartukresto.ru/en/restaurants), Fartuk brin
 
 Consider Fartuk Resto if a small team needs a local POS, a kitchen display, direct ordering and guest CRM. If online ordering is your only priority, you can start with the website and CRM and keep your register. For a full switch, check data exports, card terminals, receipts and refunds first.
 
-[POS evaluation guide and cost worksheet](https://urbortex.github.io/fartuk-resto/en/)
+**[Download the cost worksheet in Russian](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx)** · [Rush-hour order test](https://urbortex.github.io/fartuk-resto/en/#shift)
 
 “We’ve always done it this way” deserves to go in the bin. If one person takes the order on a Friday night, another keys it in from a phone, and a third runs to the kitchen to see if it’s ready, **why the hell is your team still doing all that by hand?**
 
@@ -46,7 +46,7 @@ In a dine-in restaurant, the server opens a table and sends dishes to the kitche
 
 **How fast is the register?** The local Fartuk POS core is written in Rust and uses PostgreSQL. Orders are stored on site. The register can accept an order without waiting for a response from the cloud. Across six synthetic load tests, all 900 orders made it through pickup. In each run, at least 95% of order acceptance requests took 372 ms or less.
 
-[Test method and measurements](guides/iiko-r-keeper.en.md#pos-performance) · [About Fartuk POS](https://fartukresto.ru/en/restaurants/pos) · [Help center](https://fartukresto.ru/help/)
+[Order 27 on the kitchen display](https://fartukresto.ru/en/restaurants/video?t=16) · [Test method and measurements](guides/iiko-r-keeper.en.md#pos-performance) · [About Fartuk POS](https://fartukresto.ru/en/restaurants/pos) · [Help center](https://fartukresto.ru/help/)
 
 ## Hotel CRM and QR-code service catalog
 
@@ -58,24 +58,26 @@ The guest in room **204** wants dinner and a sauna session. They scan the QR cod
 
 A small hotel can start with in-room breakfast. A country hotel can add equipment rentals, sauna sessions, excursions, and an events calendar. Room bookings and check-in stay in your property management system (PMS).
 
-[Explore the hotel catalog](https://fartukresto.ru/en/hotels) · [See an order in the hotel CRM](assets/hotel-crm.webp)
+[Explore the hotel catalog](https://fartukresto.ru/en/hotels) · [See an order in the hotel CRM](assets/hotel-crm.webp) · [How a guest checks a room service order](https://fartukresto.ru/en/hotels/video?t=20)
 
 ## Fartuk pricing
 
-Setup is free. The first **30 days cost 0 RUB** and include the guest-facing storefront and staff dashboard. The free plan excludes online payments and full integrations.
+If you already have a register, you can start with the ordering website and CRM. For a register, kitchen display and online orders together, choose POS + CRM. We arrange POS pilots in advance. The **30-day free trial** for one location starts when the storefront and CRM are ready. No card is required. Paid access doesn’t start automatically.
 
-| Business | Start plan |
-| --- | --- |
-| [Restaurant or café](https://fartukresto.ru/offer) | **1% of sales through Fartuk**, with a minimum of **5,900 RUB per location per month** |
-| [Hotel or guesthouse](https://fartukresto.ru/offer/hotels) | **4,999 RUB per month**, with **0% Fartuk commission** on orders |
+| What you need | Base monthly fee in Russia |
+| --- | ---: |
+| [POS](https://fartukresto.ru/en/restaurants/pos) for the register, dining room, kitchen and pickup | RUB 3,500 per location |
+| [CRM](https://fartukresto.ru/en/restaurants/crm) for the website, orders, guest records and loyalty | RUB 4,000 per location |
+| [POS + CRM](https://fartukresto.ru/en/pricing) for in-person and online orders | RUB 5,900 per location |
+| [Hotels](https://fartukresto.ru/en/offer/hotels) for in-room orders and services | RUB 4,999 per hotel with no Fartuk commission on orders |
 
-Chains and franchises can arrange custom Enterprise terms.
+All three restaurant plans include the first **RUB 600,000** in monthly sales per location. Add **1% only on the amount above that threshold**. Use the value of items in paid, completed orders processed under your plan, after discounts and confirmed refunds. If a refund is confirmed after the month of the order closes, deduct it from sales for the next billing month. Exclude delivery fees, tips, subscription fees, external orders and test orders. POS + CRM has one threshold per location. Count each order once, even if it goes through both systems.
 
-Say two coffee shops process 450,000 RUB and 800,000 RUB through Fartuk in one month. You pay 5,900 RUB for the first and 8,000 RUB for the second. **That’s 13,900 RUB for two locations.**
+The example assumes no guest service fee. If the parties agree separately to the guest service fee option for a location, the restaurant pays only the fixed subscription fee.
 
-Sales include orders placed through Fartuk, including POS, once they are paid and completed. Each order counts once. Discounts and confirmed refunds are deducted. Delivery fees and tips are excluded. Card payment processing in Russia is set up separately.
+**Two coffee shops on POS + CRM.** With RUB 450,000 in monthly sales, the first shop pays RUB 5,900. With RUB 800,000, the second pays RUB 5,900 plus RUB 2,000 on the excess. Together they pay **RUB 13,800 for the month**.
 
-[Current pricing and examples](https://fartukresto.ru/en/pricing) · Terms checked on December 25, 2026.
+[Calculate your fee](https://fartukresto.ru/en/pricing) · [POS, CRM and POS + CRM terms](https://fartukresto.ru/en/offer/2026-12-28). Both parties agree in writing on the plan, location, term and first billing month, citing this version of the terms. Existing customers should check which terms apply to their agreement.
 
 ## Get started
 
@@ -83,4 +85,4 @@ Send Alexey a link to your menu or a list of your services. For a restaurant, in
 
 **[Message us on Telegram](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [Get started as a restaurant](https://fartukresto.ru/en/welcome) · [Get started as a hotel](https://fartukresto.ru/en/welcome?type=hotel)
 
-[Fartuk website](https://fartukresto.ru/en) · [Presentation PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [News](https://t.me/fartuk_resto) · [Support](https://t.me/fartuk_resto_bot) · [Journal](https://fartukresto.ru/en/journal) · [Partners](https://fartukresto.ru/en/affiliate)
+[Fartuk website](https://fartukresto.ru/en) · [Presentation PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [News](https://t.me/fartuk_resto) · [Restaurant and hotel operators’ group in Russian](https://t.me/fartuk_club) · [Support](https://t.me/fartuk_resto_bot) · [Journal](https://fartukresto.ru/en/journal) · [Partners](https://fartukresto.ru/en/affiliate)

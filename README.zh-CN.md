@@ -14,7 +14,7 @@
 
 如果小团队需要本地收银、后厨屏幕、自营官网接单和顾客管理，可以考虑 Fartuk Resto。只想增加线上订单时，可保留现有收银系统，先开通官网和 CRM。若要整体切换，请先核对数据导出、银行卡终端、小票和退款流程。
 
-[收银系统选型指南和成本测算表](https://urbortex.github.io/fartuk-resto/zh-cn/)
+**[下载俄文成本测算表](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx)** · [晚高峰订单测试](https://urbortex.github.io/fartuk-resto/zh-cn/#shift)
 
 「我们一直这么做」这句话也该和旧收银系统一起退休了。周五晚高峰，一人接单，一人照着手机把订单再录一遍，还有一人跑去后厨问菜好了没有。**这些事为什么还得靠人来回跑？**
 
@@ -46,7 +46,7 @@
 
 **收银有多快？** Fartuk POS 的本地核心采用 Rust 和 PostgreSQL。订单保存在门店本地，收银端无需等待云端响应即可接单。在六轮模拟负载测试中，900 笔订单全部完成出餐交付。每轮至少有 95% 的接单请求在 372 毫秒内完成。
 
-[测试方法与结果](guides/iiko-r-keeper.zh-CN.md#pos-接单速度) · [了解 Fartuk POS](https://fartukresto.ru/restaurants/pos) · [使用指南](https://fartukresto.ru/help/)
+[在后厨屏幕查看 27 号订单（俄语演示）](https://fartukresto.ru/restaurants/video?t=16) · [测试方法与结果](guides/iiko-r-keeper.zh-CN.md#pos-接单速度) · [了解 Fartuk POS](https://fartukresto.ru/restaurants/pos) · [使用指南](https://fartukresto.ru/help/)
 
 ## 酒店 CRM 与扫码服务目录
 
@@ -58,24 +58,26 @@
 
 小型酒店可以从早餐送房做起。郊区度假酒店可以加上设备租赁、桑拿、观光活动和活动日程。客房预订和入住手续继续在你现有的酒店管理系统（PMS）中办理。
 
-[查看酒店服务目录](https://fartukresto.ru/hotels) · [查看酒店 CRM 的订单界面](assets/hotel-crm.webp)
+[查看酒店服务目录](https://fartukresto.ru/hotels) · [查看酒店 CRM 的订单界面](assets/hotel-crm.webp) · [住客如何查看送餐进度（俄语演示）](https://fartukresto.ru/hotels/video?t=20)
 
 ## Fartuk 怎么收费
 
-免费开通，前 **30 天 0 ₽**。免费期可使用面向顾客的展示页和团队后台。免费期不包含在线支付和完整的系统对接功能。
+已有收银系统的门店可以单独开通点餐官网和 CRM。如果还需要收银和后厨屏幕，可以选 POS + CRM。收银系统的试点需提前协商。点餐页面和 CRM 就绪后，单店可**免费试用 30 天**，无需绑定银行卡，试用结束后不会自动转为付费订阅。
 
-| 适用对象 | 「起步」套餐 |
-| --- | --- |
-| [餐厅或咖啡馆](https://fartukresto.ru/offer) | 按 **Fartuk 内成交额的 1%** 收费，**每家门店每月最低 5,900 ₽** |
-| [酒店或旅馆](https://fartukresto.ru/offer/hotels) | **每月 4,999 ₽**，Fartuk 的订单佣金为 **0%** |
+| 选择的服务 | 俄罗斯市场固定月费 |
+| --- | ---: |
+| [POS](https://fartukresto.ru/restaurants/pos) 收银、堂食、后厨和出餐 | 每店 3,500 卢布 |
+| [CRM](https://fartukresto.ru/restaurants/crm) 官网、订单、顾客档案和会员计划 | 每店 4,000 卢布 |
+| [POS + CRM](https://fartukresto.ru/pricing) 堂食和线上接单 | 每店 5,900 卢布 |
+| [酒店](https://fartukresto.ru/offer/hotels) 客房点餐和服务预约 | 每家酒店 4,999 卢布，Fartuk 不收订单佣金 |
 
-连锁品牌与加盟体系可选择 Enterprise 企业方案，具体条件另议。
+三个餐饮套餐都按门店独立计费。每家门店的月度计费营业额在 **600,000 卢布**以内只收固定月费，**仅对超出部分加收 1%**。按所选套餐统计已付款且已完成的订单中的商品金额，扣除折扣和已确认的退款，不计配送费、小费、订阅费、外部订单和测试订单。如果在订单入账当月结算结束后才确认退款，应从下一个计费月的营业额中扣除这笔退款。使用 POS + CRM 时，合并计算同一门店的计费营业额，600,000 卢布的门槛只适用一次，同一笔订单只计一次。
 
-例如，两家咖啡馆一个月通过 Fartuk 分别成交 450,000 ₽ 和 800,000 ₽。第一家付 5,900 ₽，第二家付 8,000 ₽，**两家共 13,900 ₽**。
+以下示例按不向顾客收取服务费的方案计算。若双方另行约定该门店采用顾客服务费方案，则门店只需支付固定订阅费。
 
-成交额按通过 Fartuk 完成且已付款的订单计算，包含 POS 订单。每笔只计一次，扣除折扣和已确认的退款，不计配送费和小费。银行卡收单服务需单独开通。上述金额均为俄罗斯卢布。
+**以两家使用 POS + CRM 的咖啡馆为例。** 第一家月成交额为 450,000 卢布，月费为 5,900 卢布。第二家月成交额为 800,000 卢布，除 5,900 卢布外，超出部分另收 2,000 卢布。两家当月共付 **13,800 卢布**。
 
-[最新价格与费用试算](https://fartukresto.ru/pricing) · 以上价格于 2026 年 12 月 25 日核实。
+[试算费用](https://fartukresto.ru/pricing) · [POS、CRM 和 POS + CRM 许可条款](https://fartukresto.ru/offer/2026-12-28)。双方需书面确认套餐、门店、期限和首个计费月，并注明适用本版本。已有合同的客户请核对所适用的条款版本。
 
 ## 怎么开始
 
@@ -83,4 +85,4 @@
 
 **[在 Telegram 联系我们](https://t.me/fartukresto_manager)** · **[alexey@fartukresto.ru](mailto:alexey@fartukresto.ru)** · [开通餐厅服务](https://fartukresto.ru/welcome) · [开通酒店服务](https://fartukresto.ru/welcome?type=hotel)
 
-[Fartuk 官网](https://fartukresto.ru/) · [英文产品介绍 PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [产品动态](https://t.me/fartuk_resto) · [支持](https://t.me/fartuk_resto_bot) · [博客](https://fartukresto.ru/journal) · [合作伙伴](https://fartukresto.ru/affiliate)
+[Fartuk 官网](https://fartukresto.ru/) · [英文产品介绍 PDF](https://fartukresto.ru/presentation/Fartuk-Resto-EN.pdf) · [产品动态](https://t.me/fartuk_resto) · [餐厅和酒店经营者交流群（俄语）](https://t.me/fartuk_club) · [支持](https://t.me/fartuk_resto_bot) · [博客](https://fartukresto.ru/journal) · [合作伙伴](https://fartukresto.ru/affiliate)

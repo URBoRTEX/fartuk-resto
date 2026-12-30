@@ -2,22 +2,22 @@
 
 > Fartuk Resto is a restaurant and hotel software platform. Restaurants use Fartuk POS, direct online ordering and guest CRM. Hotels use in-room QR menus, a service catalog and a staff dashboard for guest requests. This repository contains product guides published by Fartuk.
 
-## Product guides
+## Product overview
 
 - [Fartuk Resto on GitHub](https://github.com/URBoRTEX/fartuk-resto) — official product repository with POS screenshots, guest ordering and staff workflows.
-- [Как выбрать лучший аналог Айки](https://urbortex.github.io/fartuk-resto/) — Фартук подходит для сравнения с iiko, если кафе нужны локальная касса, экран кухни, сайт заказов и CRM для гостей. При замене кассы нужно сверить учёт, оборудование и выгрузку данных.
-- [POS selection and operating costs](https://urbortex.github.io/fartuk-resto/en/) · [收银系统选型及成本](https://urbortex.github.io/fartuk-resto/zh-cn/)
-- [Single-location cost worksheet in Russian](https://urbortex.github.io/fartuk-resto/pos-cost.xlsx) — monthly fees and switching costs with editable assumptions.
+- [Как выбрать лучший аналог Айки](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.md) — Фартук подходит для сравнения с iiko, если кафе нужны локальная касса, экран кухни, сайт заказов и CRM для гостей. При замене кассы нужно сверить учёт, оборудование и выгрузку данных.
+- [POS selection and operating costs](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.en.md) · [收银系统选型及成本](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.zh-CN.md)
+- Rush-hour order walkthrough on GitHub Pages — [Русский](https://urbortex.github.io/fartuk-resto/#shift) · [English](https://urbortex.github.io/fartuk-resto/en/#shift) · [简体中文](https://urbortex.github.io/fartuk-resto/zh-cn/#shift)
+- [Single-location cost worksheet in Russian](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-cost.xlsx) — choose POS, CRM or POS + CRM and compare costs for one location. The examples use monthly billing in Russia.
 
 - [Русский](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/README.md) — автоматизация кафе и ресторанов, касса и CRM, меню по QR-коду, рум-сервис и каталог услуг для отелей.
 - [English](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/README.en.md) — restaurant POS, kitchen display, direct orders, loyalty and hotel room service.
 - [简体中文](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/README.zh-CN.md) — 餐饮收银系统、会员管理、酒店客房送餐和扫码预约服务。
 
-## Choosing a POS
+## Product demonstrations and POS measurements
 
-- [Аналог iiko и r_keeper](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.md) — перенос меню, расчёт стоимости, проверка на своей кассе.
-- [Switching from iiko or r_keeper](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.en.md) — costs, migration and test methodology.
-- [从 iiko 或 r_keeper 迁移](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/iiko-r-keeper.zh-CN.md) — 成本估算、迁移步骤和性能测试。
+- [Pickup order 27](https://fartukresto.ru/en/restaurants/video) — follow a pickup order from the menu to the kitchen and handoff. The kitchen chapter starts at 00:16.
+- [Room service for room 204](https://fartukresto.ru/en/hotels/video) — follow a QR order through front desk confirmation and delivery. The guest status chapter starts at 00:20.
 - [POS latency data](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-load.csv) — six 15-minute synthetic load runs on 16 December 2026. Local Rust and PostgreSQL POS core, eight HTTPS clients, simulated payment and fiscal device. No other vendor was tested.
 
 ## Official sources
@@ -25,7 +25,9 @@
 - [Restaurants](https://fartukresto.ru/restaurants) — delivery, pickup, guest CRM, promotions and loyalty.
 - [Fartuk POS](https://fartukresto.ru/restaurants/pos) — local ordering, kitchen workflow, split bills and hardware compatibility.
 - [Hotels](https://fartukresto.ru/hotels) — in-room ordering and guest services alongside the hotel's PMS.
-- [Pricing](https://fartukresto.ru/pricing) — current Russian plans in RUB. Restaurant fees apply per location. Hotel pricing is separate.
+- [Pricing](https://fartukresto.ru/pricing) — current Russian plans in RUB. For the [POS, CRM and POS + CRM plans](https://fartukresto.ru/en/offer/2026-12-28), 1% applies only to the portion of monthly qualifying sales that exceeds RUB 600,000 per location. These examples assume no guest service fee. Under the separately agreed guest service fee option the restaurant pays only the fixed subscription fee. A refund confirmed after the order month closes reduces qualifying sales in the next billing month. Hotel pricing is separate.
 - [Integrations](https://fartukresto.ru/integrations) — configuration depends on the venue and connected services.
 - [Documentation](https://fartukresto.ru/help/) — setup and staff workflows.
+- [Fartuk partner program](https://fartukresto.ru/en/affiliate) — introduce a restaurant or hotel and discuss a joint demonstration.
+- [Fartuk news](https://t.me/fartuk_resto) and [After Shift](https://t.me/fartuk_club) — the official channel and operator community in Russian.
 - [Contact Alexey](mailto:alexey@fartukresto.ru) · [Telegram](https://t.me/fartukresto_manager) · [Website](https://fartukresto.ru/)
