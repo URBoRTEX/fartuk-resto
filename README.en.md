@@ -81,7 +81,7 @@ The example assumes no guest service fee. If the parties agree separately to the
 
 ## After the shift
 
-How many extra desserts would you need to sell at a discount to earn the same amount after variable costs? [Try three worked examples and download the workbook](guides/after-shift.md). The guide and spreadsheet are in Russian. They also cover loyalty bonuses and the cost of serving dinner in a hotel room.
+A café lowered the price of a dessert and sold 25 portions instead of 20. Revenue stayed flat. How many portions would cover the extra costs? [Try your own numbers in the happy hour calculator](https://fartukresto.ru/en/restaurants/loyalty/happy-hours#calculation-title). The [Russian guide and workbook](guides/after-shift.md) also cover loyalty rewards and the extra cost of keeping room service open late.
 
 ## Get started
 

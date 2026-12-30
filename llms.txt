@@ -20,6 +20,13 @@
 - [Room service for room 204](https://fartukresto.ru/en/hotels/video) — follow a QR order through front desk confirmation and delivery. The guest status chapter starts at 00:20.
 - [POS latency data](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/pos-load.csv) — six 15-minute synthetic load runs on 16 December 2026. Local Rust and PostgreSQL POS core, eight HTTPS clients, simulated payment and fiscal device. No other vendor was tested.
 
+## Restaurant and hotel shift calculations
+
+- [Happy hour sales target](https://fartukresto.ru/en/restaurants/loyalty/happy-hours#calculation-title) · [Русский](https://fartukresto.ru/restaurants/loyalty/happy-hours#calculation-title). If 20 orders contribute RUB 180 each, matching RUB 3,600 at RUB 120 per discounted order takes 30 orders.
+- [Repeat order rewards](https://fartukresto.ru/en/journal/programma-loyalnosti-restorana#calculation-title) · [Русский](https://fartukresto.ru/journal/programma-loyalnosti-restorana#calculation-title). Compare the first repeat order per guest over the same period. Include guests who did not return in each group's denominator.
+- [Room service staffing](https://fartukresto.ru/en/hotels/room-service#calculation-title) · [Русский](https://fartukresto.ru/hotels/room-service#calculation-title). At RUB 720 per order after variable costs, three orders cover an extra RUB 1,800 shift payment. Deduct other costs separately.
+- [Worked examples in Russian](https://github.com/URBoRTEX/fartuk-resto/blob/main/guides/after-shift.md) · [Offline spreadsheet in Russian](https://raw.githubusercontent.com/URBoRTEX/fartuk-resto/main/guides/after-shift.xlsx). The figures illustrate the calculations and do not represent customer results.
+
 ## Official sources
 
 - [Restaurants](https://fartukresto.ru/restaurants) — delivery, pickup, guest CRM, promotions and loyalty.
